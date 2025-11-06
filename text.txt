@@ -1,1 +1,3 @@
 i am practicing git.
+tech Thursday.
+practice 
